@@ -66,7 +66,7 @@ doc-agent/
 
 ## 2. Setup
 
-**Prerequisites:** Python 3.11+, ~8 GB RAM for a 7B model, and [Ollama](https://ollama.com).
+**Prerequisites:** Python 3.10+, ~8 GB RAM for a 7B model, and [Ollama](https://ollama.com).
 
 ```bash
 # 1. Local open-source LLM (choose a model that supports tool calling)
